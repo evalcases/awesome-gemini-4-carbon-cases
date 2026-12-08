@@ -14,9 +14,9 @@ A Minecraft-style voxel game built in about 30 minutes in roughly one attempt.
 
 ## Output
 
-[![Minecraft-Style Game — play on EvalCases](https://files.evalcases.com/cases/carbon-minecraft-style-game/video-1-poster-99c1bd7552e5.jpg)](https://www.evalcases.com/cases/carbon-minecraft-style-game)
+[![Minecraft-Style Game — watch on EvalCases](https://files.evalcases.com/cases/carbon-minecraft-style-game/video-1-poster-99c1bd7552e5.jpg)](https://www.evalcases.com/cases/carbon-minecraft-style-game)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-minecraft-style-game) · [Video file](https://files.evalcases.com/cases/carbon-minecraft-style-game/video-1-05cb98c2a15f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-minecraft-style-game)
 
 **Note:** Via @dummerspast39 on X. The author reports roughly 30 minutes and approximately one attempt under a poor harness. No runnable project is provided here; interaction, stability and the author’s model ranking were not independently tested. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

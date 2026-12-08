@@ -13,9 +13,9 @@ An interactive crystal citrus model with peelable layers, lighting and animated 
 
 ## Output
 
-[![Crystal Citrus — play on EvalCases](https://files.evalcases.com/cases/carbon-crystal-citrus/video-1-poster-b89dd03d8f2d.jpg)](https://www.evalcases.com/cases/carbon-crystal-citrus)
+[![Crystal Citrus — watch on EvalCases](https://files.evalcases.com/cases/carbon-crystal-citrus/video-1-poster-b89dd03d8f2d.jpg)](https://www.evalcases.com/cases/carbon-crystal-citrus)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-crystal-citrus) · [Video file](https://files.evalcases.com/cases/carbon-crystal-citrus/video-1-e5e7d68ef9f6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-crystal-citrus)
 
 **Note:** Via @pankajkumar_dev on X. The author reports roughly 20 minutes and an Arena display name of gemini-4-argon. The identification as Carbon is the author's claim. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

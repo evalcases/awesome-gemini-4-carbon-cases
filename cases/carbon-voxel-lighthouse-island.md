@@ -14,9 +14,9 @@ A voxel lighthouse island cycling through daylight, night and weather changes.
 
 ## Output
 
-[![Voxel Lighthouse Island — play on EvalCases](https://files.evalcases.com/cases/carbon-voxel-lighthouse-island/video-1-poster-5bb99bcf2e71.jpg)](https://www.evalcases.com/cases/carbon-voxel-lighthouse-island)
+[![Voxel Lighthouse Island — watch on EvalCases](https://files.evalcases.com/cases/carbon-voxel-lighthouse-island/video-1-poster-5bb99bcf2e71.jpg)](https://www.evalcases.com/cases/carbon-voxel-lighthouse-island)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-voxel-lighthouse-island) · [Video file](https://files.evalcases.com/cases/carbon-voxel-lighthouse-island/video-1-25885aa1577f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-voxel-lighthouse-island)
 
 **Note:** Via @LuminaBench on X. The source praises voxel detail; sampled frames identify the concrete lighthouse scene. The prompt and code are not provided. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

@@ -13,9 +13,9 @@ A sailing ship with a red hull and tan sails on a foaming sea with birds overhea
 
 ## Output
 
-[![Red-Hulled Sailing Ship — play on EvalCases](https://files.evalcases.com/cases/carbon-red-hulled-sailing-ship/video-1-poster-da80f3706c73.jpg)](https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship)
+[![Red-Hulled Sailing Ship — watch on EvalCases](https://files.evalcases.com/cases/carbon-red-hulled-sailing-ship/video-1-poster-da80f3706c73.jpg)](https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship) · [Video file](https://files.evalcases.com/cases/carbon-red-hulled-sailing-ship/video-1-2fb981d04253.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship)
 
 **Note:** Via @doe_naps on X. Sampled frames show close and distant views with foam and birds. Its hull, trim and sails differ from the three-lighting-state ship; the creator’s Carbon attribution and full implementation remain unverified. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

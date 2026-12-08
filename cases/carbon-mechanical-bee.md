@@ -13,9 +13,9 @@ A mechanical bee animation flying a figure-eight path, shown as a step up in pol
 
 ## Output
 
-[![Mechanical Bee — play on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-bee/video-1-poster-e31f47faeb75.jpg)](https://www.evalcases.com/cases/carbon-mechanical-bee)
+[![Mechanical Bee — watch on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-bee/video-1-poster-e31f47faeb75.jpg)](https://www.evalcases.com/cases/carbon-mechanical-bee)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-bee) · [Video file](https://files.evalcases.com/cases/carbon-mechanical-bee/video-1-e25429f09f3e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-bee)
 
 **Note:** Via @thtbee_ on X. The creator reports improved polish over Argon and points to an earlier Argon test. The comparison has no controlled timing or success-rate data. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

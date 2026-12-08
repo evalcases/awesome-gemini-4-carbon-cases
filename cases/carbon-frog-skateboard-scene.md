@@ -13,9 +13,9 @@ An animated frog riding a skateboard through a stylized 3D scene.
 
 ## Output
 
-[![Frog Skateboard Scene — play on EvalCases](https://files.evalcases.com/cases/carbon-frog-skateboard-scene/video-1-poster-edd8cc39576f.jpg)](https://www.evalcases.com/cases/carbon-frog-skateboard-scene)
+[![Frog Skateboard Scene — watch on EvalCases](https://files.evalcases.com/cases/carbon-frog-skateboard-scene/video-1-poster-edd8cc39576f.jpg)](https://www.evalcases.com/cases/carbon-frog-skateboard-scene)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-frog-skateboard-scene) · [Video file](https://files.evalcases.com/cases/carbon-frog-skateboard-scene/video-1-168f168fad12.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-frog-skateboard-scene)
 
 **Note:** Via @SPAC89 on X. The concrete task is visible in the media despite a broad caption. The author's favorable speed impression is not a timed measurement. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

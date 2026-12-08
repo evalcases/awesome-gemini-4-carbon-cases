@@ -14,9 +14,9 @@ A voxel river landscape with water reflections and changing weather.
 
 ## Output
 
-[![Voxel River and Weather — play on EvalCases](https://files.evalcases.com/cases/carbon-voxel-river-weather/video-1-poster-1c3a4b81c48f.jpg)](https://www.evalcases.com/cases/carbon-voxel-river-weather)
+[![Voxel River and Weather — watch on EvalCases](https://files.evalcases.com/cases/carbon-voxel-river-weather/video-1-poster-1c3a4b81c48f.jpg)](https://www.evalcases.com/cases/carbon-voxel-river-weather)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-voxel-river-weather) · [Video file](https://files.evalcases.com/cases/carbon-voxel-river-weather/video-1-065113c685af.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-voxel-river-weather)
 
 **Note:** Via @abhinavflac on X. The author reports taking 2–3 times longer than Argon. This is an individual comparison without a common timing protocol. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

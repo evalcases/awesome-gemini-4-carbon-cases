@@ -14,9 +14,9 @@ A pastel SVG pelican on a bicycle with flapping wings and gripping claws.
 
 ## Output
 
-[![Pastel Pelican Cyclist — play on EvalCases](https://files.evalcases.com/cases/carbon-pastel-pelican-cyclist/video-1-poster-d40502df21e9.jpg)](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
+[![Pastel Pelican Cyclist — watch on EvalCases](https://files.evalcases.com/cases/carbon-pastel-pelican-cyclist/video-1-poster-d40502df21e9.jpg)](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist) · [Video file](https://files.evalcases.com/cases/carbon-pastel-pelican-cyclist/video-1-e17c5d6dad97.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
 
 **Note:** Via @abhinavflac on X. The author highlights flapping wings and claws. Shared subject matter with other pelican tests does not imply a shared output. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

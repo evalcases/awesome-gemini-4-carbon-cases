@@ -13,9 +13,9 @@ A side-scrolling platformer with outdoor and underground levels, built first try
 
 ## Output
 
-[![Mario-Style Platformer — play on EvalCases](https://files.evalcases.com/cases/carbon-mario-style-platformer/video-1-poster-a4425f36051b.jpg)](https://www.evalcases.com/cases/carbon-mario-style-platformer)
+[![Mario-Style Platformer — watch on EvalCases](https://files.evalcases.com/cases/carbon-mario-style-platformer/video-1-poster-a4425f36051b.jpg)](https://www.evalcases.com/cases/carbon-mario-style-platformer)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-mario-style-platformer) · [Video file](https://files.evalcases.com/cases/carbon-mario-style-platformer/video-1-978b3421e171.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-mario-style-platformer)
 
 **Note:** Via @LuminaBench on X. The creator reports about 30 minutes and a successful first attempt. The recording does not verify every collision, level rule or restart path. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

@@ -20,9 +20,9 @@ voxel art of a colossal brass steampunk mechanical kraken attacking a sunken Vic
 
 ## Output
 
-[![Mechanical Kraken Diorama — play on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-kraken-diorama/video-1-poster-2eeef90dd257.jpg)](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
+[![Mechanical Kraken Diorama — watch on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-kraken-diorama/video-1-poster-2eeef90dd257.jpg)](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama) · [Video file](https://files.evalcases.com/cases/carbon-mechanical-kraken-diorama/video-1-51de808d6709.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
 
 **Note:** Via @HarshithLucky3 on X. The source specifies a steampunk kraken, Victorian submarine and hydrothermal vent. It calls the Arena checkpoint Carbon despite the Argon display name. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

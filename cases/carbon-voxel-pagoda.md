@@ -14,9 +14,9 @@ A detailed voxel pagoda island shown under several lighting conditions.
 
 ## Output
 
-[![Voxel Pagoda — play on EvalCases](https://files.evalcases.com/cases/carbon-voxel-pagoda/video-1-poster-602a23170839.jpg)](https://www.evalcases.com/cases/carbon-voxel-pagoda)
+[![Voxel Pagoda — watch on EvalCases](https://files.evalcases.com/cases/carbon-voxel-pagoda/video-1-poster-602a23170839.jpg)](https://www.evalcases.com/cases/carbon-voxel-pagoda)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-voxel-pagoda) · [Video file](https://files.evalcases.com/cases/carbon-voxel-pagoda/video-1-104f2c27cad5.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-voxel-pagoda)
 
 **Note:** Via @LuminaBench on X. The creator reports being 2–4 times slower than Argon depending on the task. This estimate is not a measured model-wide latency claim. The same creator also places this pagoda beside three other model outputs. The comparison media retains the original labels and is grouped here rather than counted as another Carbon generation. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

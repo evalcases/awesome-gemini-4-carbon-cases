@@ -14,9 +14,9 @@ A Three.js cola bottle built from mathematical shader geometry with no external 
 
 ## Output
 
-[![Cola Bottle in a Single Shader — play on EvalCases](https://files.evalcases.com/cases/carbon-cola-bottle-single-shader/video-1-poster-e313cb5e2455.jpg)](https://www.evalcases.com/cases/carbon-cola-bottle-single-shader)
+[![Cola Bottle in a Single Shader — watch on EvalCases](https://files.evalcases.com/cases/carbon-cola-bottle-single-shader/video-1-poster-e313cb5e2455.jpg)](https://www.evalcases.com/cases/carbon-cola-bottle-single-shader)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-cola-bottle-single-shader) · [Video file](https://files.evalcases.com/cases/carbon-cola-bottle-single-shader/video-1-0f6d9769c610.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-cola-bottle-single-shader)
 
 **Note:** Via @dummerspast39 on X. The creator reports no external models or assets and a 21-tooth cap. This is a shader demonstration, distinct from the earlier SVG bottle; the code, asset dependencies and tooth count were not independently checked. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

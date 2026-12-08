@@ -13,9 +13,9 @@ A fantastical 3D city with a train running on elevated tracks between towers.
 
 ## Output
 
-[![Sky Railway City — play on EvalCases](https://files.evalcases.com/cases/carbon-sky-railway-city/video-1-poster-e1a620f8419a.jpg)](https://www.evalcases.com/cases/carbon-sky-railway-city)
+[![Sky Railway City — watch on EvalCases](https://files.evalcases.com/cases/carbon-sky-railway-city/video-1-poster-e1a620f8419a.jpg)](https://www.evalcases.com/cases/carbon-sky-railway-city)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-sky-railway-city) · [Video file](https://files.evalcases.com/cases/carbon-sky-railway-city/video-1-1a93074558e6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-sky-railway-city)
 
 **Note:** Via @SPAC89 on X. The task is identified from the video rather than the generic caption. The caption's release prediction and model ranking are not evidence about this scene. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

@@ -14,9 +14,9 @@ A robotic eye that blinks, focuses and breaks into an exploded view, from one pr
 
 ## Output
 
-[![Robotic Eye with Exploded View — play on EvalCases](https://files.evalcases.com/cases/carbon-robotic-eye-exploded-view/video-1-poster-e3bb44957ac2.jpg)](https://www.evalcases.com/cases/carbon-robotic-eye-exploded-view)
+[![Robotic Eye with Exploded View — watch on EvalCases](https://files.evalcases.com/cases/carbon-robotic-eye-exploded-view/video-1-poster-e3bb44957ac2.jpg)](https://www.evalcases.com/cases/carbon-robotic-eye-exploded-view)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-robotic-eye-exploded-view) · [Video file](https://files.evalcases.com/cases/carbon-robotic-eye-exploded-view/video-1-42335a5836da.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-robotic-eye-exploded-view)
 
 **Note:** Via @noclipepe on X. The creator reports one prompt and 29 minutes 49 seconds. The source recording is linked; runnable code, complete interaction and repeatability have not been independently verified. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

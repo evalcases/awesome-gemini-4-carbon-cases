@@ -14,9 +14,9 @@ A voxel castle landscape shown across daylight, night and aerial views.
 
 ## Output
 
-[![Voxel Castle Landscape — play on EvalCases](https://files.evalcases.com/cases/carbon-voxel-castle-landscape/video-1-poster-1d56eaf39118.jpg)](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
+[![Voxel Castle Landscape — watch on EvalCases](https://files.evalcases.com/cases/carbon-voxel-castle-landscape/video-1-poster-1d56eaf39118.jpg)](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-voxel-castle-landscape) · [Video file](https://files.evalcases.com/cases/carbon-voxel-castle-landscape/video-1-bd1bee39719a.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
 
 **Note:** Via @Mr_Salio on X. The media shows a distinct castle output. The poster's comparison with Opus is an opinion; no controlled benchmark or generation process is supplied. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

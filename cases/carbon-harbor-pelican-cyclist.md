@@ -14,9 +14,9 @@ An animated harbor pelican-on-a-bicycle SVG; the tester flags a poor UI and very
 
 ## Output
 
-[![Harbor Pelican Cyclist — play on EvalCases](https://files.evalcases.com/cases/carbon-harbor-pelican-cyclist/video-1-poster-4abbf52c3b89.jpg)](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
+[![Harbor Pelican Cyclist — watch on EvalCases](https://files.evalcases.com/cases/carbon-harbor-pelican-cyclist/video-1-poster-4abbf52c3b89.jpg)](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist) · [Video file](https://files.evalcases.com/cases/carbon-harbor-pelican-cyclist/video-1-d899000c2760.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
 
 **Note:** Via @LuminaBench on X. The tester explicitly calls the UI poor and the generation very slow. Preserve these drawbacks alongside the visible animation. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

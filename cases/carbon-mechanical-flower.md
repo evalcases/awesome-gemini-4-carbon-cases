@@ -14,9 +14,9 @@ A Three.js mechanical flower with shifting materials and lighting, plus a small 
 
 ## Output
 
-[![Mechanical Flower — play on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-flower/video-1-poster-3b8a6ca7a66b.jpg)](https://www.evalcases.com/cases/carbon-mechanical-flower)
+[![Mechanical Flower — watch on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-flower/video-1-poster-3b8a6ca7a66b.jpg)](https://www.evalcases.com/cases/carbon-mechanical-flower)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-flower) · [Video file](https://files.evalcases.com/cases/carbon-mechanical-flower/video-1-f98502490ecf.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-flower)
 
 **Note:** Via @thtbee_ on X. The creator reports about 1 hour 43 minutes and says the bee was added after an open-ended request. The timing is self-reported. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 

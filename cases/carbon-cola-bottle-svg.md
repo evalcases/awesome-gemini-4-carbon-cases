@@ -14,9 +14,9 @@ A dimensional cola-bottle product shot drawn as SVG in about five minutes.
 
 ## Output
 
-[![Cola Bottle SVG — play on EvalCases](https://files.evalcases.com/cases/carbon-cola-bottle-svg/video-1-poster-7e8dff13ad87.jpg)](https://www.evalcases.com/cases/carbon-cola-bottle-svg)
+[![Cola Bottle SVG — watch on EvalCases](https://files.evalcases.com/cases/carbon-cola-bottle-svg/video-1-poster-7e8dff13ad87.jpg)](https://www.evalcases.com/cases/carbon-cola-bottle-svg)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/carbon-cola-bottle-svg) · [Video file](https://files.evalcases.com/cases/carbon-cola-bottle-svg/video-1-26a35f125634.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-cola-bottle-svg)
 
 **Note:** Via @dummerspast39 on X. The creator reports around five minutes in Arena. The recording shows the result, but the SVG implementation and comparison with Opus were not independently reproduced. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
