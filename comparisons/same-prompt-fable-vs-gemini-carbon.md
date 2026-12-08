@@ -1,6 +1,6 @@
 # Same Prompt: Fable 5.2 vs Gemini 4 Carbon
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/same-prompt-fable-vs-gemini-carbon
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/same-prompt-fable-vs-gemini-carbon
 
 Fable 5.2 and Gemini 4 Carbon given the same prompt, compared side by side.
 
@@ -26,6 +26,6 @@ Fable 5.2 and Gemini 4 Carbon given the same prompt, compared side by side.
 > Which do you prefer?
 
 ---
-[Original post](https://x.com/_MaxBlade/status/2120355412021231795) by @_MaxBlade · added to EvalCases on 2026-11-11 · [View on evalcases.com](https://www.evalcases.com/cases/same-prompt-fable-vs-gemini-carbon)
+[Original post](https://x.com/_MaxBlade/status/2120355412021231795) by @_MaxBlade · added to VibeBench on 2026-11-11 · [View on evalcases.com](https://www.evalcases.com/cases/same-prompt-fable-vs-gemini-carbon)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

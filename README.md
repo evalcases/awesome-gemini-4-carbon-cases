@@ -1,10 +1,10 @@
 # Awesome Gemini 4 Carbon cases
 
-The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world Gemini 4 Carbon outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
 **Released:** 2026-11-10  
-**On EvalCases:** https://www.evalcases.com/models/gemini-4-carbon
+**On VibeBench:** https://www.evalcases.com/models/gemini-4-carbon
 
 ## Cases (21)
 
@@ -68,7 +68,7 @@ Gemini 4 Carbon side by side with other models. Each comparison also appears in 
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

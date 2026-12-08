@@ -1,6 +1,6 @@
 # V8 Engine in FreeCAD and Blender
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/v8-engine-freecad-blender
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/v8-engine-freecad-blender
 
 A V8 engine modeled in FreeCAD and rendered in Blender.
 
@@ -16,11 +16,11 @@ A V8 engine modeled in FreeCAD and rendered in Blender.
 
 [![V8 Engine in FreeCAD and Blender](https://files.evalcases.com/cases/v8-engine-freecad-blender/cover-24a7527cc0aa.jpg)](https://www.evalcases.com/cases/v8-engine-freecad-blender)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/v8-engine-freecad-blender)
+▶ [See the result on VibeBench](https://www.evalcases.com/cases/v8-engine-freecad-blender)
 
 **Note:** Via @ai_for_success on X.
 
 ---
-[Original post](https://x.com/ai_for_success/status/2120317619588972867) by @ai_for_success · added to EvalCases on 2026-11-11 · [View on evalcases.com](https://www.evalcases.com/cases/v8-engine-freecad-blender)
+[Original post](https://x.com/ai_for_success/status/2120317619588972867) by @ai_for_success · added to VibeBench on 2026-11-11 · [View on evalcases.com](https://www.evalcases.com/cases/v8-engine-freecad-blender)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

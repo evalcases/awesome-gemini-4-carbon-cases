@@ -1,6 +1,6 @@
 # Rain Scene with Music Loop
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-rain-scene-music-loop
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-rain-scene-music-loop
 
 An SVG rain scene with a generated JavaScript sleep-music loop, about 4,000 lines in one attempt.
 
@@ -14,13 +14,13 @@ An SVG rain scene with a generated JavaScript sleep-music loop, about 4,000 line
 
 ## Output
 
-[![Rain Scene with Music Loop — watch on EvalCases](https://files.evalcases.com/cases/carbon-rain-scene-music-loop/video-1-poster-20573837e72f.jpg)](https://www.evalcases.com/cases/carbon-rain-scene-music-loop)
+[![Rain Scene with Music Loop — watch on VibeBench](https://files.evalcases.com/cases/carbon-rain-scene-music-loop/video-1-poster-20573837e72f.jpg)](https://www.evalcases.com/cases/carbon-rain-scene-music-loop)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-rain-scene-music-loop)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-rain-scene-music-loop)
 
 **Note:** Via @chetaslua on X. The creator attributes the music and rain scene to Carbon and reports roughly 4,000 lines in one attempt. Code length, music originality and complete playback behavior have not been independently verified. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/chetaslua/status/2115935747798950069) by @chetaslua · added to EvalCases on 2026-10-29 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-rain-scene-music-loop)
+[Original post](https://x.com/chetaslua/status/2115935747798950069) by @chetaslua · added to VibeBench on 2026-10-29 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-rain-scene-music-loop)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Mario-Style Platformer
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-mario-style-platformer
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-mario-style-platformer
 
 A side-scrolling platformer with outdoor and underground levels, built first try in about 30 minutes.
 
@@ -13,13 +13,13 @@ A side-scrolling platformer with outdoor and underground levels, built first try
 
 ## Output
 
-[![Mario-Style Platformer — watch on EvalCases](https://files.evalcases.com/cases/carbon-mario-style-platformer/video-1-poster-a4425f36051b.jpg)](https://www.evalcases.com/cases/carbon-mario-style-platformer)
+[![Mario-Style Platformer — watch on VibeBench](https://files.evalcases.com/cases/carbon-mario-style-platformer/video-1-poster-a4425f36051b.jpg)](https://www.evalcases.com/cases/carbon-mario-style-platformer)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-mario-style-platformer)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-mario-style-platformer)
 
 **Note:** Via @LuminaBench on X. The creator reports about 30 minutes and a successful first attempt. The recording does not verify every collision, level rule or restart path. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/LuminaBench/status/2112848294581813473) by @LuminaBench · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-mario-style-platformer)
+[Original post](https://x.com/LuminaBench/status/2112848294581813473) by @LuminaBench · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-mario-style-platformer)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

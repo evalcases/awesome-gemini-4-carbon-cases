@@ -1,6 +1,6 @@
 # Mechanical Flower
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-mechanical-flower
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-mechanical-flower
 
 A Three.js mechanical flower with shifting materials and lighting, plus a small bee added after an open-ended follow-up.
 
@@ -14,13 +14,13 @@ A Three.js mechanical flower with shifting materials and lighting, plus a small 
 
 ## Output
 
-[![Mechanical Flower — watch on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-flower/video-1-poster-3b8a6ca7a66b.jpg)](https://www.evalcases.com/cases/carbon-mechanical-flower)
+[![Mechanical Flower — watch on VibeBench](https://files.evalcases.com/cases/carbon-mechanical-flower/video-1-poster-3b8a6ca7a66b.jpg)](https://www.evalcases.com/cases/carbon-mechanical-flower)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-flower)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-mechanical-flower)
 
 **Note:** Via @thtbee_ on X. The creator reports about 1 hour 43 minutes and says the bee was added after an open-ended request. The timing is self-reported. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/thtbee_/status/2112935205703147750) by @thtbee_ · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-mechanical-flower)
+[Original post](https://x.com/thtbee_/status/2112935205703147750) by @thtbee_ · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-mechanical-flower)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._
