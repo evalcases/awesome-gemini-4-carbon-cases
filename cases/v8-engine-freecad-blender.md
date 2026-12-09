@@ -14,9 +14,9 @@ A V8 engine modeled in FreeCAD and rendered in Blender.
 
 ## Output
 
-[![V8 Engine in FreeCAD and Blender](https://files.evalcases.com/cases/v8-engine-freecad-blender/cover-24a7527cc0aa.jpg)](https://www.evalcases.com/cases/v8-engine-freecad-blender)
+[![V8 Engine in FreeCAD and Blender — watch on EvalCases](https://files.evalcases.com/cases/v8-engine-freecad-blender/x-image-96351d8d9be3.jpg)](https://www.evalcases.com/cases/v8-engine-freecad-blender)
 
-▶ [See the result on EvalCases](https://www.evalcases.com/cases/v8-engine-freecad-blender)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/v8-engine-freecad-blender)
 
 **Note:** Via @ai_for_success on X.
 
