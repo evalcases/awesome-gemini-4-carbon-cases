@@ -1,6 +1,6 @@
 # Voxel River and Weather
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-voxel-river-weather
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-voxel-river-weather
 
 A voxel river landscape with water reflections and changing weather.
 
@@ -14,13 +14,13 @@ A voxel river landscape with water reflections and changing weather.
 
 ## Output
 
-[![Voxel River and Weather — watch on VibeBench](https://files.evalcases.com/cases/carbon-voxel-river-weather/video-1-poster-1c3a4b81c48f.jpg)](https://www.evalcases.com/cases/carbon-voxel-river-weather)
+[![Voxel River and Weather — watch on EvalCases](https://files.evalcases.com/cases/carbon-voxel-river-weather/video-1-poster-1c3a4b81c48f.jpg)](https://www.evalcases.com/cases/carbon-voxel-river-weather)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-voxel-river-weather)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-voxel-river-weather)
 
 **Note:** Via @abhinavflac on X. The author reports taking 2–3 times longer than Argon. This is an individual comparison without a common timing protocol. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/abhinavflac/status/2112910206644756745) by @abhinavflac · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-voxel-river-weather)
+[Original post](https://x.com/abhinavflac/status/2112910206644756745) by @abhinavflac · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-voxel-river-weather)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

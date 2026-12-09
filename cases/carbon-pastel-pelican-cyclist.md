@@ -1,6 +1,6 @@
 # Pastel Pelican Cyclist
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist
 
 A pastel SVG pelican on a bicycle with flapping wings and gripping claws.
 
@@ -14,13 +14,13 @@ A pastel SVG pelican on a bicycle with flapping wings and gripping claws.
 
 ## Output
 
-[![Pastel Pelican Cyclist — watch on VibeBench](https://files.evalcases.com/cases/carbon-pastel-pelican-cyclist/video-1-poster-d40502df21e9.jpg)](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
+[![Pastel Pelican Cyclist — watch on EvalCases](https://files.evalcases.com/cases/carbon-pastel-pelican-cyclist/video-1-poster-d40502df21e9.jpg)](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
 
 **Note:** Via @abhinavflac on X. The author highlights flapping wings and claws. Shared subject matter with other pelican tests does not imply a shared output. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/abhinavflac/status/2112825133052428378) by @abhinavflac · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
+[Original post](https://x.com/abhinavflac/status/2112825133052428378) by @abhinavflac · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-pastel-pelican-cyclist)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

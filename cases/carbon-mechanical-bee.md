@@ -1,6 +1,6 @@
 # Mechanical Bee
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-mechanical-bee
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-mechanical-bee
 
 A mechanical bee animation flying a figure-eight path, shown as a step up in polish over an earlier Argon attempt.
 
@@ -13,13 +13,13 @@ A mechanical bee animation flying a figure-eight path, shown as a step up in pol
 
 ## Output
 
-[![Mechanical Bee — watch on VibeBench](https://files.evalcases.com/cases/carbon-mechanical-bee/video-1-poster-e31f47faeb75.jpg)](https://www.evalcases.com/cases/carbon-mechanical-bee)
+[![Mechanical Bee — watch on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-bee/video-1-poster-e31f47faeb75.jpg)](https://www.evalcases.com/cases/carbon-mechanical-bee)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-mechanical-bee)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-bee)
 
 **Note:** Via @thtbee_ on X. The creator reports improved polish over Argon and points to an earlier Argon test. The comparison has no controlled timing or success-rate data. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/thtbee_/status/2112971691966267827) by @thtbee_ · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-mechanical-bee)
+[Original post](https://x.com/thtbee_/status/2112971691966267827) by @thtbee_ · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-mechanical-bee)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

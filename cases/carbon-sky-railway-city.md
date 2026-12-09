@@ -1,6 +1,6 @@
 # Sky Railway City
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-sky-railway-city
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-sky-railway-city
 
 A fantastical 3D city with a train running on elevated tracks between towers.
 
@@ -13,13 +13,13 @@ A fantastical 3D city with a train running on elevated tracks between towers.
 
 ## Output
 
-[![Sky Railway City — watch on VibeBench](https://files.evalcases.com/cases/carbon-sky-railway-city/video-1-poster-e1a620f8419a.jpg)](https://www.evalcases.com/cases/carbon-sky-railway-city)
+[![Sky Railway City — watch on EvalCases](https://files.evalcases.com/cases/carbon-sky-railway-city/video-1-poster-e1a620f8419a.jpg)](https://www.evalcases.com/cases/carbon-sky-railway-city)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-sky-railway-city)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-sky-railway-city)
 
 **Note:** Via @SPAC89 on X. The task is identified from the video rather than the generic caption. The caption's release prediction and model ranking are not evidence about this scene. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/SPAC89/status/2112849450993336595) by @SPAC89 · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-sky-railway-city)
+[Original post](https://x.com/SPAC89/status/2112849450993336595) by @SPAC89 · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-sky-railway-city)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

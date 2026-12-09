@@ -1,6 +1,6 @@
 # Harbor Pelican Cyclist
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist
 
 An animated harbor pelican-on-a-bicycle SVG; the tester flags a poor UI and very slow generation.
 
@@ -14,13 +14,13 @@ An animated harbor pelican-on-a-bicycle SVG; the tester flags a poor UI and very
 
 ## Output
 
-[![Harbor Pelican Cyclist — watch on VibeBench](https://files.evalcases.com/cases/carbon-harbor-pelican-cyclist/video-1-poster-4abbf52c3b89.jpg)](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
+[![Harbor Pelican Cyclist — watch on EvalCases](https://files.evalcases.com/cases/carbon-harbor-pelican-cyclist/video-1-poster-4abbf52c3b89.jpg)](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
 
 **Note:** Via @LuminaBench on X. The tester explicitly calls the UI poor and the generation very slow. Preserve these drawbacks alongside the visible animation. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/LuminaBench/status/2112830849771004187) by @LuminaBench · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
+[Original post](https://x.com/LuminaBench/status/2112830849771004187) by @LuminaBench · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

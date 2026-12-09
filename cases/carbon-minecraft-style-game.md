@@ -1,6 +1,6 @@
 # Minecraft-Style Game
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-minecraft-style-game
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-minecraft-style-game
 
 A Minecraft-style voxel game built in about 30 minutes in roughly one attempt.
 
@@ -14,13 +14,13 @@ A Minecraft-style voxel game built in about 30 minutes in roughly one attempt.
 
 ## Output
 
-[![Minecraft-Style Game — watch on VibeBench](https://files.evalcases.com/cases/carbon-minecraft-style-game/video-1-poster-99c1bd7552e5.jpg)](https://www.evalcases.com/cases/carbon-minecraft-style-game)
+[![Minecraft-Style Game — watch on EvalCases](https://files.evalcases.com/cases/carbon-minecraft-style-game/video-1-poster-99c1bd7552e5.jpg)](https://www.evalcases.com/cases/carbon-minecraft-style-game)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-minecraft-style-game)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-minecraft-style-game)
 
 **Note:** Via @dummerspast39 on X. The author reports roughly 30 minutes and approximately one attempt under a poor harness. No runnable project is provided here; interaction, stability and the author’s model ranking were not independently tested. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/dummerspast39/status/2116502497158201520) by @dummerspast39 · added to VibeBench on 2026-10-31 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-minecraft-style-game)
+[Original post](https://x.com/dummerspast39/status/2116502497158201520) by @dummerspast39 · added to EvalCases on 2026-10-31 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-minecraft-style-game)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

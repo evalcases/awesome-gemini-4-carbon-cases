@@ -1,6 +1,6 @@
 # Castle and Dragon
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-castle-and-dragon
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-castle-and-dragon
 
 A voxel island with a castle and a fire-breathing dragon, shown before and after three follow-up prompts.
 
@@ -14,13 +14,13 @@ A voxel island with a castle and a fire-breathing dragon, shown before and after
 
 ## Output
 
-[![Castle and Dragon — watch on VibeBench](https://files.evalcases.com/cases/carbon-castle-and-dragon/video-1-poster-82ab2243f029.jpg)](https://www.evalcases.com/cases/carbon-castle-and-dragon)
+[![Castle and Dragon — watch on EvalCases](https://files.evalcases.com/cases/carbon-castle-and-dragon/video-1-poster-82ab2243f029.jpg)](https://www.evalcases.com/cases/carbon-castle-and-dragon)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-castle-and-dragon)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-castle-and-dragon)
 
 **Note:** Via @semichenkko on X. The creator presents the same island, castle and dragon on the first prompt and after three more prompts, highlighting the fire effect. The follow-up text and execution logs are not provided; this is one author’s comparison, not a controlled success-rate test. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/semichenkko/status/2116198626187706722) by @semichenkko · added to VibeBench on 2026-10-30 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-castle-and-dragon)
+[Original post](https://x.com/semichenkko/status/2116198626187706722) by @semichenkko · added to EvalCases on 2026-10-30 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-castle-and-dragon)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

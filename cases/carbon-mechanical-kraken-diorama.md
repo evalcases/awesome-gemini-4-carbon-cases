@@ -1,6 +1,6 @@
 # Mechanical Kraken Diorama
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama
 
 A voxel diorama of a brass steampunk kraken, a Victorian submarine and a hydrothermal vent.
 
@@ -20,13 +20,13 @@ voxel art of a colossal brass steampunk mechanical kraken attacking a sunken Vic
 
 ## Output
 
-[![Mechanical Kraken Diorama — watch on VibeBench](https://files.evalcases.com/cases/carbon-mechanical-kraken-diorama/video-1-poster-2eeef90dd257.jpg)](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
+[![Mechanical Kraken Diorama — watch on EvalCases](https://files.evalcases.com/cases/carbon-mechanical-kraken-diorama/video-1-poster-2eeef90dd257.jpg)](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
 
 **Note:** Via @HarshithLucky3 on X. The source specifies a steampunk kraken, Victorian submarine and hydrothermal vent. It calls the Arena checkpoint Carbon despite the Argon display name. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/HarshithLucky3/status/2112882176912158877) by @HarshithLucky3 · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
+[Original post](https://x.com/HarshithLucky3/status/2112882176912158877) by @HarshithLucky3 · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._

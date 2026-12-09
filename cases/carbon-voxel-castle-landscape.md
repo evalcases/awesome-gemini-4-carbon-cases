@@ -1,6 +1,6 @@
 # Voxel Castle Landscape
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/carbon-voxel-castle-landscape
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/carbon-voxel-castle-landscape
 
 A voxel castle landscape shown across daylight, night and aerial views.
 
@@ -14,13 +14,13 @@ A voxel castle landscape shown across daylight, night and aerial views.
 
 ## Output
 
-[![Voxel Castle Landscape — watch on VibeBench](https://files.evalcases.com/cases/carbon-voxel-castle-landscape/video-1-poster-1d56eaf39118.jpg)](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
+[![Voxel Castle Landscape — watch on EvalCases](https://files.evalcases.com/cases/carbon-voxel-castle-landscape/video-1-poster-1d56eaf39118.jpg)](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
 
 **Note:** Via @Mr_Salio on X. The media shows a distinct castle output. The poster's comparison with Opus is an opinion; no controlled benchmark or generation process is supplied. Listed in awesome-gemini-4-carbon-guide-and-use-cases.
 
 ---
-[Original post](https://x.com/Mr_Salio/status/2112856590386643413) by @Mr_Salio · added to VibeBench on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
+[Original post](https://x.com/Mr_Salio/status/2112856590386643413) by @Mr_Salio · added to EvalCases on 2026-10-21 · [View on evalcases.com](https://www.evalcases.com/cases/carbon-voxel-castle-landscape)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-carbon-cases/issues/new)._
