@@ -64,7 +64,7 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 </tr>
 </table>
 
-## Comparisons (24)
+## Comparisons (25)
 
 Gemini 4 Carbon side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -72,37 +72,40 @@ Gemini 4 Carbon side by side with other models. Each comparison also appears in 
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-bicycle-animation-three-models"><img src="assets/thumbs/carbon-bicycle-animation-three-models.jpg" width="200" alt="Bicycle Animation Across Three Models"></a><br><a href="comparisons/carbon-bicycle-animation-three-models.md">Bicycle Animation Across Three Models</a> · 👍 585</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-radial-engine-comparison"><img src="assets/thumbs/carbon-radial-engine-comparison.jpg" width="200" alt="Nine-Cylinder Radial Engine"></a><br><a href="comparisons/carbon-radial-engine-comparison.md">Nine-Cylinder Radial Engine</a> · 👍 337</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jony-palino-detail-compare-gpt-6-3-astra"><img src="assets/thumbs/jony-palino-detail-compare-gpt-6-3-astra.jpg" width="200" alt="Detail Level Across Four Models"></a><br><a href="comparisons/jony-palino-detail-compare-gpt-6-3-astra.md">Detail Level Across Four Models</a> · 👍 150</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-zombie-hand-animation"><img src="assets/thumbs/carbon-zombie-hand-animation.jpg" width="200" alt="Zombie Hand Animation"></a><br><a href="comparisons/carbon-zombie-hand-animation.md">Zombie Hand Animation</a> · 👍 175</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/horse-galloping-water-comparison"><img src="assets/thumbs/horse-galloping-water-comparison.jpg" width="200" alt="Horse Galloping Through Water Comparison"></a><br><a href="comparisons/horse-galloping-water-comparison.md">Horse Galloping Through Water Comparison</a> · 👍 164</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/horse-galloping-water-comparison"><img src="assets/thumbs/horse-galloping-water-comparison.jpg" width="200" alt="Horse Galloping Through Water Comparison"></a><br><a href="comparisons/horse-galloping-water-comparison.md">Horse Galloping Through Water Comparison</a> · 👍 164</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cathedral-of-ice-comparison"><img src="assets/thumbs/cathedral-of-ice-comparison.jpg" width="200" alt="Cathedral of Ice Comparison"></a><br><a href="comparisons/cathedral-of-ice-comparison.md">Cathedral of Ice Comparison</a> · 👍 148</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/up-house-test-comparison"><img src="assets/thumbs/up-house-test-comparison.jpg" width="200" alt="Up House Test Comparison"></a><br><a href="comparisons/up-house-test-comparison.md">Up House Test Comparison</a> · 👍 147</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/same-prompt-fable-vs-gemini-carbon"><img src="assets/thumbs/same-prompt-fable-vs-gemini-carbon.jpg" width="200" alt="Same Prompt: Fable 5.2 vs Gemini 4 Carbon"></a><br><a href="comparisons/same-prompt-fable-vs-gemini-carbon.md">Same Prompt: Fable 5.2 vs Gemini 4 Carbon</a> · 👍 135</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-cafe-racer-inspection"><img src="assets/thumbs/carbon-cafe-racer-inspection.jpg" width="200" alt="Café Racer Inspection"></a><br><a href="comparisons/carbon-cafe-racer-inspection.md">Café Racer Inspection</a> · 👍 130</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-cafe-racer-inspection"><img src="assets/thumbs/carbon-cafe-racer-inspection.jpg" width="200" alt="Café Racer Inspection"></a><br><a href="comparisons/carbon-cafe-racer-inspection.md">Café Racer Inspection</a> · 👍 130</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-haunted-house-website"><img src="assets/thumbs/carbon-haunted-house-website.jpg" width="200" alt="Haunted House Website"></a><br><a href="comparisons/carbon-haunted-house-website.md">Haunted House Website</a> · 👍 114</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/octopus-reef-ledge-comparison"><img src="assets/thumbs/octopus-reef-ledge-comparison.jpg" width="200" alt="Octopus Gripping a Reef Ledge"></a><br><a href="comparisons/octopus-reef-ledge-comparison.md">Octopus Gripping a Reef Ledge</a> · 👍 95</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/web-swinging-manhattan-comparison"><img src="assets/thumbs/web-swinging-manhattan-comparison.jpg" width="200" alt="Web-Swinging Through Manhattan"></a><br><a href="comparisons/web-swinging-manhattan-comparison.md">Web-Swinging Through Manhattan</a> · 👍 84</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-jaw-three-models"><img src="assets/thumbs/carbon-mechanical-jaw-three-models.jpg" width="200" alt="Mechanical Jaw Across Three Models"></a><br><a href="comparisons/carbon-mechanical-jaw-three-models.md">Mechanical Jaw Across Three Models</a> · 👍 84</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-jaw-three-models"><img src="assets/thumbs/carbon-mechanical-jaw-three-models.jpg" width="200" alt="Mechanical Jaw Across Three Models"></a><br><a href="comparisons/carbon-mechanical-jaw-three-models.md">Mechanical Jaw Across Three Models</a> · 👍 84</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-gta-game-attempt"><img src="assets/thumbs/astra-gta-game-attempt.jpg" width="200" alt="GTA Game Attempt"></a><br><a href="comparisons/astra-gta-game-attempt.md">GTA Game Attempt</a> · 👍 81</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/desert-horse-gallop-comparison"><img src="assets/thumbs/desert-horse-gallop-comparison.jpg" width="200" alt="Desert Horse Gallop Comparison"></a><br><a href="comparisons/desert-horse-gallop-comparison.md">Desert Horse Gallop Comparison</a> · 👍 77</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-v8-engine-inspection"><img src="assets/thumbs/carbon-v8-engine-inspection.jpg" width="200" alt="V8 Engine Inspection"></a><br><a href="comparisons/carbon-v8-engine-inspection.md">V8 Engine Inspection</a> · 👍 70</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison"><img src="assets/thumbs/lion-juggling-seasons-svg-comparison.jpg" width="200" alt="Juggling Lion Across Four Seasons"></a><br><a href="comparisons/lion-juggling-seasons-svg-comparison.md">Juggling Lion Across Four Seasons</a> · 👍 60</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-trio-prompt-comparison"><img src="assets/thumbs/gemini-4-trio-prompt-comparison.jpg" width="200" alt="Gemini 4 Trio Prompt Comparison"></a><br><a href="comparisons/gemini-4-trio-prompt-comparison.md">Gemini 4 Trio Prompt Comparison</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-eagle"><img src="assets/thumbs/carbon-mechanical-eagle.jpg" width="200" alt="Mechanical Eagle"></a><br><a href="comparisons/carbon-mechanical-eagle.md">Mechanical Eagle</a> · 👍 58</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-eagle"><img src="assets/thumbs/carbon-mechanical-eagle.jpg" width="200" alt="Mechanical Eagle"></a><br><a href="comparisons/carbon-mechanical-eagle.md">Mechanical Eagle</a> · 👍 58</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-watch-inspection"><img src="assets/thumbs/carbon-mechanical-watch-inspection.jpg" width="200" alt="Mechanical Watch Inspection"></a><br><a href="comparisons/carbon-mechanical-watch-inspection.md">Mechanical Watch Inspection</a> · 👍 56</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-pelican-bicycle-carbon-vs-sol"><img src="assets/thumbs/threejs-pelican-bicycle-carbon-vs-sol.jpg" width="200" alt="Three.js Pelican on a Bicycle: Carbon vs Sol"></a><br><a href="comparisons/threejs-pelican-bicycle-carbon-vs-sol.md">Three.js Pelican on a Bicycle: Carbon vs Sol</a> · 👍 48</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/looping-walk-cycle-four-models"><img src="assets/thumbs/looping-walk-cycle-four-models.jpg" width="200" alt="Looping Walk Cycle: Four Models"></a><br><a href="comparisons/looping-walk-cycle-four-models.md">Looping Walk Cycle: Four Models</a> · 👍 29</td>
 </tr>
 </table>
