@@ -8,7 +8,7 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 **Released:** 2026-11-09  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-carbon
 
-## Cases (33)
+## Cases (34)
 
 <table>
 <tr>
@@ -50,16 +50,17 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-fuji-garden"><img src="assets/thumbs/carbon-fuji-garden.jpg" width="200" alt="Fuji Garden"></a><br><a href="cases/carbon-fuji-garden.md">Fuji Garden</a> · 👍 94</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/theme-park-hd-pixel-art"><img src="assets/thumbs/theme-park-hd-pixel-art.jpg" width="200" alt="Theme Park HD Pixel-Art Remake"></a><br><a href="cases/theme-park-hd-pixel-art.md">Theme Park HD Pixel-Art Remake</a> · 👍 90</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/conway-game-of-life-yellow-creature"><img src="assets/thumbs/conway-game-of-life-yellow-creature.jpg" width="200" alt="Conway's Game of Life that builds a yellow creature"></a><br><a href="cases/conway-game-of-life-yellow-creature.md">Conway's Game of Life that builds a yellow creature</a> · 👍 70</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-creatures-spiderweb"><img src="assets/thumbs/carbon-mechanical-creatures-spiderweb.jpg" width="200" alt="Mechanical Creatures and a Spiderweb"></a><br><a href="cases/carbon-mechanical-creatures-spiderweb.md">Mechanical Creatures and a Spiderweb</a> · 👍 85</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-3d-racing-game"><img src="assets/thumbs/carbon-3d-racing-game.jpg" width="200" alt="3D Racing Game"></a><br><a href="cases/carbon-3d-racing-game.md">3D Racing Game</a> · 👍 65</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-3d-racing-game"><img src="assets/thumbs/carbon-3d-racing-game.jpg" width="200" alt="3D Racing Game"></a><br><a href="cases/carbon-3d-racing-game.md">3D Racing Game</a> · 👍 65</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-four-season-pelican-cyclist"><img src="assets/thumbs/carbon-four-season-pelican-cyclist.jpg" width="200" alt="Four-Season Pelican Cyclist"></a><br><a href="cases/carbon-four-season-pelican-cyclist.md">Four-Season Pelican Cyclist</a> · 👍 63</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-five-story-pagoda"><img src="assets/thumbs/carbon-five-story-pagoda.jpg" width="200" alt="Five-Story Pagoda"></a><br><a href="cases/carbon-five-story-pagoda.md">Five-Story Pagoda</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-hogwarts-voxel-build"><img src="assets/thumbs/carbon-hogwarts-voxel-build.jpg" width="200" alt="Hogwarts Voxel Build"></a><br><a href="cases/carbon-hogwarts-voxel-build.md">Hogwarts Voxel Build</a> · 👍 55</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-sports-car-svg"><img src="assets/thumbs/carbon-sports-car-svg.jpg" width="200" alt="Sports Car SVG"></a><br><a href="cases/carbon-sports-car-svg.md">Sports Car SVG</a> · 👍 50</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-sports-car-svg"><img src="assets/thumbs/carbon-sports-car-svg.jpg" width="200" alt="Sports Car SVG"></a><br><a href="cases/carbon-sports-car-svg.md">Sports Car SVG</a> · 👍 50</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-shark"><img src="assets/thumbs/carbon-mechanical-shark.jpg" width="200" alt="Mechanical Shark"></a><br><a href="cases/carbon-mechanical-shark.md">Mechanical Shark</a> · 👍 34</td>
 </tr>
 </table>
