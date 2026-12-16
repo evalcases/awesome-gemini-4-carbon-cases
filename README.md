@@ -43,14 +43,14 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-crystal-citrus"><img src="assets/thumbs/carbon-crystal-citrus.jpg" width="200" alt="Crystal Citrus"></a><br><a href="cases/carbon-crystal-citrus.md">Crystal Citrus</a> · 👍 122</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/conway-game-of-life-yellow-creature"><img src="assets/thumbs/conway-game-of-life-yellow-creature.jpg" width="200" alt="Conway's Game of Life that builds a yellow creature"></a><br><a href="cases/conway-game-of-life-yellow-creature.md">Conway's Game of Life that builds a yellow creature</a> · 👍 80</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-coastal-pelican-cyclist"><img src="assets/thumbs/carbon-coastal-pelican-cyclist.jpg" width="200" alt="Coastal Pelican Cyclist"></a><br><a href="cases/carbon-coastal-pelican-cyclist.md">Coastal Pelican Cyclist</a> · 👍 99</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-block-world-sandbox"><img src="assets/thumbs/carbon-block-world-sandbox.jpg" width="200" alt="Block World Sandbox"></a><br><a href="cases/carbon-block-world-sandbox.md">Block World Sandbox</a> · 👍 95</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-lantern-river-night"><img src="assets/thumbs/carbon-lantern-river-night.jpg" width="200" alt="Lantern River Night"></a><br><a href="cases/carbon-lantern-river-night.md">Lantern River Night</a> · 👍 94</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-lantern-river-night"><img src="assets/thumbs/carbon-lantern-river-night.jpg" width="200" alt="Lantern River Night"></a><br><a href="cases/carbon-lantern-river-night.md">Lantern River Night</a> · 👍 94</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-fuji-garden"><img src="assets/thumbs/carbon-fuji-garden.jpg" width="200" alt="Fuji Garden"></a><br><a href="cases/carbon-fuji-garden.md">Fuji Garden</a> · 👍 94</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/theme-park-hd-pixel-art"><img src="assets/thumbs/theme-park-hd-pixel-art.jpg" width="200" alt="Theme Park HD Pixel-Art Remake"></a><br><a href="cases/theme-park-hd-pixel-art.md">Theme Park HD Pixel-Art Remake</a> · 👍 90</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/conway-game-of-life-yellow-creature"><img src="assets/thumbs/conway-game-of-life-yellow-creature.jpg" width="200" alt="Conway's Game of Life that builds a yellow creature"></a><br><a href="cases/conway-game-of-life-yellow-creature.md">Conway's Game of Life that builds a yellow creature</a> · 👍 70</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-creatures-spiderweb"><img src="assets/thumbs/carbon-mechanical-creatures-spiderweb.jpg" width="200" alt="Mechanical Creatures and a Spiderweb"></a><br><a href="cases/carbon-mechanical-creatures-spiderweb.md">Mechanical Creatures and a Spiderweb</a> · 👍 85</td>
 </tr>
 <tr>
