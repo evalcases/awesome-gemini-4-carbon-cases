@@ -11,6 +11,12 @@ A sailing ship with a red hull and tan sails on a foaming sea with birds overhea
 | Author | [@doe_naps](https://x.com/doe_naps) |
 | Original post | 8.3k views · 153 likes · 7 reposts · 12 replies (as of 2026-12-07) |
 
+## Prompt
+
+```text
+Create an interactive 3D historical sailing ship in the open sea that can be explored in a browser. Focus on an exceptionally detailed ship, with realistic wooden construction, sails, masts, rigging and deck details. Pay particular attention to the ocean's realism, including waves, water reflections, sunlight, and the ship's interaction with the water. This is a benchmark, so push the visual quality and realism as far as possible.
+```
+
 ## Output
 
 [![Red-Hulled Sailing Ship — watch on EvalCases](https://files.evalcases.com/cases/carbon-red-hulled-sailing-ship/video-1-poster-da80f3706c73.jpg)](https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship)

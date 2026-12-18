@@ -12,6 +12,12 @@ A dimensional cola-bottle product shot drawn as SVG in about five minutes.
 | Author | [@dummerspast39](https://x.com/dummerspast39) |
 | Original post | 87k views · 712 likes · 27 reposts · 40 replies (as of 2026-12-07) |
 
+## Prompt
+
+```text
+Create an extremely detailed showcase of a slightly angetaute coca cola glas bottle. Like instantly recognizable. Little animation fo maybe bubbles inside. It is a showcase of ur skills. Quality >> speed. Make it as detailed and stunning as you can
+```
+
 ## Output
 
 [![Cola Bottle SVG — watch on EvalCases](https://files.evalcases.com/cases/carbon-cola-bottle-svg/video-1-poster-7e8dff13ad87.jpg)](https://www.evalcases.com/cases/carbon-cola-bottle-svg)
