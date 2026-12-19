@@ -9,7 +9,7 @@ A 70-second short film, The Late Mirror, assembled by Gemini 4 Carbon, which the
 | Model | [Gemini 4 Carbon](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@mochet55](https://x.com/mochet55) |
-| Original post | 22k views · 19 likes · 2 reposts · 4 bookmarks · 1 replies (as of 2026-12-18) |
+| Original post | 34k views · 28 likes · 3 reposts · 6 bookmarks · 2 replies (as of 2026-12-19) |
 
 ## Output
 
