@@ -5,7 +5,7 @@
 The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
-**Released:** 2026-11-09  
+**Released:** 2026-11-10  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-carbon
 
 ## Cases (35)
@@ -36,8 +36,8 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-castle-and-dragon"><img src="assets/thumbs/carbon-castle-and-dragon.jpg" width="200" alt="Castle and Dragon"></a><br><a href="cases/carbon-castle-and-dragon.md">Castle and Dragon</a> · 👍 176</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama"><img src="assets/thumbs/carbon-mechanical-kraken-diorama.jpg" width="200" alt="Mechanical Kraken Diorama"></a><br><a href="cases/carbon-mechanical-kraken-diorama.md">Mechanical Kraken Diorama</a> · 👍 162</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist"><img src="assets/thumbs/carbon-harbor-pelican-cyclist.jpg" width="200" alt="Harbor Pelican Cyclist"></a><br><a href="cases/carbon-harbor-pelican-cyclist.md">Harbor Pelican Cyclist</a> · 👍 162</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama"><img src="assets/thumbs/carbon-mechanical-kraken-diorama.jpg" width="200" alt="Mechanical Kraken Diorama"></a><br><a href="cases/carbon-mechanical-kraken-diorama.md">Mechanical Kraken Diorama</a> · 👍 162</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship"><img src="assets/thumbs/carbon-red-hulled-sailing-ship.jpg" width="200" alt="Red-Hulled Sailing Ship"></a><br><a href="cases/carbon-red-hulled-sailing-ship.md">Red-Hulled Sailing Ship</a> · 👍 153</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-frog-skateboard-scene"><img src="assets/thumbs/carbon-frog-skateboard-scene.jpg" width="200" alt="Frog Skateboard Scene"></a><br><a href="cases/carbon-frog-skateboard-scene.md">Frog Skateboard Scene</a> · 👍 145</td>
 </tr>
@@ -66,7 +66,7 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 </tr>
 </table>
 
-## Comparisons (27)
+## Comparisons (28)
 
 Gemini 4 Carbon side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -90,8 +90,8 @@ Gemini 4 Carbon side by side with other models. Each comparison also appears in 
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/octopus-reef-ledge-comparison"><img src="assets/thumbs/octopus-reef-ledge-comparison.jpg" width="200" alt="Octopus Gripping a Reef Ledge"></a><br><a href="comparisons/octopus-reef-ledge-comparison.md">Octopus Gripping a Reef Ledge</a> · 👍 95</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/web-swinging-manhattan-comparison"><img src="assets/thumbs/web-swinging-manhattan-comparison.jpg" width="200" alt="Web-Swinging Through Manhattan"></a><br><a href="comparisons/web-swinging-manhattan-comparison.md">Web-Swinging Through Manhattan</a> · 👍 84</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-jaw-three-models"><img src="assets/thumbs/carbon-mechanical-jaw-three-models.jpg" width="200" alt="Mechanical Jaw Across Three Models"></a><br><a href="comparisons/carbon-mechanical-jaw-three-models.md">Mechanical Jaw Across Three Models</a> · 👍 84</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/web-swinging-manhattan-comparison"><img src="assets/thumbs/web-swinging-manhattan-comparison.jpg" width="200" alt="Web-Swinging Through Manhattan"></a><br><a href="comparisons/web-swinging-manhattan-comparison.md">Web-Swinging Through Manhattan</a> · 👍 84</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-gta-game-attempt"><img src="assets/thumbs/astra-gta-game-attempt.jpg" width="200" alt="GTA Game Attempt"></a><br><a href="comparisons/astra-gta-game-attempt.md">GTA Game Attempt</a> · 👍 81</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/desert-horse-gallop-comparison"><img src="assets/thumbs/desert-horse-gallop-comparison.jpg" width="200" alt="Desert Horse Gallop Comparison"></a><br><a href="comparisons/desert-horse-gallop-comparison.md">Desert Horse Gallop Comparison</a> · 👍 77</td>
 </tr>
@@ -103,12 +103,13 @@ Gemini 4 Carbon side by side with other models. Each comparison also appears in 
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-trio-prompt-comparison"><img src="assets/thumbs/gemini-4-trio-prompt-comparison.jpg" width="200" alt="Gemini 4 Trio Prompt Comparison"></a><br><a href="comparisons/gemini-4-trio-prompt-comparison.md">Gemini 4 Trio Prompt Comparison</a> · 👍 59</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-eagle"><img src="assets/thumbs/carbon-mechanical-eagle.jpg" width="200" alt="Mechanical Eagle"></a><br><a href="comparisons/carbon-mechanical-eagle.md">Mechanical Eagle</a> · 👍 58</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-watch-inspection"><img src="assets/thumbs/carbon-mechanical-watch-inspection.jpg" width="200" alt="Mechanical Watch Inspection"></a><br><a href="comparisons/carbon-mechanical-watch-inspection.md">Mechanical Watch Inspection</a> · 👍 56</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/buzzsaw-escape-rooms-four-ai-models-comparison"><img src="assets/thumbs/buzzsaw-escape-rooms-four-ai-models-comparison.jpg" width="200" alt="Four AI Models Escaping Rooms with Buzzsaws"></a><br><a href="comparisons/buzzsaw-escape-rooms-four-ai-models-comparison.md">Four AI Models Escaping Rooms with Buzzsaws</a> · 👍 28</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-pelican-bicycle-carbon-vs-sol"><img src="assets/thumbs/threejs-pelican-bicycle-carbon-vs-sol.jpg" width="200" alt="Three.js Pelican on a Bicycle: Carbon vs Sol"></a><br><a href="comparisons/threejs-pelican-bicycle-carbon-vs-sol.md">Three.js Pelican on a Bicycle: Carbon vs Sol</a> · 👍 48</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/looping-walk-cycle-four-models"><img src="assets/thumbs/looping-walk-cycle-four-models.jpg" width="200" alt="Looping Walk Cycle: Four Models"></a><br><a href="comparisons/looping-walk-cycle-four-models.md">Looping Walk Cycle: Four Models</a> · 👍 29</td>
 </tr>
