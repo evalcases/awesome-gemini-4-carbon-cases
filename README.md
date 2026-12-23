@@ -61,7 +61,7 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-sports-car-svg"><img src="assets/thumbs/carbon-sports-car-svg.jpg" width="200" alt="Sports Car SVG"></a><br><a href="cases/carbon-sports-car-svg.md">Sports Car SVG</a> · 👍 50</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/late-mirror-curve-mirror-short-film-gemini-4-carbon"><img src="assets/thumbs/late-mirror-curve-mirror-short-film-gemini-4-carbon.jpg" width="200" alt="The Late Mirror: A 70-Second Short Film About Roadside Curve Mirrors"></a><br><a href="cases/late-mirror-curve-mirror-short-film-gemini-4-carbon.md">The Late Mirror: A 70-Second Short Film About Roadside Curve Mirrors</a> · 👍 28</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/late-mirror-curve-mirror-short-film-gemini-4-carbon"><img src="assets/thumbs/late-mirror-curve-mirror-short-film-gemini-4-carbon.jpg" width="200" alt="The Late Mirror: A 70-Second Short Film About Roadside Curve Mirrors"></a><br><a href="cases/late-mirror-curve-mirror-short-film-gemini-4-carbon.md">The Late Mirror: A 70-Second Short Film About Roadside Curve Mirrors</a> · 👍 27</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-shark"><img src="assets/thumbs/carbon-mechanical-shark.jpg" width="200" alt="Mechanical Shark"></a><br><a href="cases/carbon-mechanical-shark.md">Mechanical Shark</a> · 👍 34</td>
 </tr>
 </table>
