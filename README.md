@@ -8,12 +8,25 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 **Released:** 2026-11-10  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-carbon
 
+## Featured with Full Prompts
+
+Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on any page below:
+
+- **[Full prompt included] Cola Bottle SVG** — Gemini 4 Carbon · 2D graphics · [View & copy prompt](https://www.evalcases.com/cases/carbon-cola-bottle-svg)
+- **[Full prompt included] Nine-Cylinder Radial Engine** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
+- **[Full prompt included] Mechanical Kraken Diorama** — Gemini 4 Carbon · 3D objects · [View & copy prompt](https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama)
+- **[Full prompt included] Red-Hulled Sailing Ship** — Gemini 4 Carbon · 3D objects · [View & copy prompt](https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship)
+- **[Full prompt included] Haunted House Website** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/carbon-haunted-house-website)
+- **[Full prompt included] Juggling Lion Across Four Seasons** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison)
+- **[Full prompt included] Mechanical Eagle** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/carbon-mechanical-eagle)
+- **[Full prompt included] Two-Stroke Engine** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/carbon-two-stroke-engine)
+
 ## Cases (35)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-flower"><img src="assets/thumbs/carbon-mechanical-flower.jpg" width="200" alt="Mechanical Flower"></a><br><a href="cases/carbon-mechanical-flower.md">Mechanical Flower</a> · 👍 1.4k</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-cola-bottle-svg"><img src="assets/thumbs/carbon-cola-bottle-svg.jpg" width="200" alt="Cola Bottle SVG"></a><br><a href="cases/carbon-cola-bottle-svg.md">Cola Bottle SVG</a> · 👍 712</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-cola-bottle-svg"><img src="assets/thumbs/carbon-cola-bottle-svg.jpg" width="200" alt="Cola Bottle SVG"></a><br><a href="cases/carbon-cola-bottle-svg.md">Cola Bottle SVG</a> · 👍 712<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-robotic-eye-exploded-view"><img src="assets/thumbs/carbon-robotic-eye-exploded-view.jpg" width="200" alt="Robotic Eye with Exploded View"></a><br><a href="cases/carbon-robotic-eye-exploded-view.md">Robotic Eye with Exploded View</a> · 👍 655</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-rain-scene-music-loop"><img src="assets/thumbs/carbon-rain-scene-music-loop.jpg" width="200" alt="Rain Scene with Music Loop"></a><br><a href="cases/carbon-rain-scene-music-loop.md">Rain Scene with Music Loop</a> · 👍 471</td>
 </tr>
@@ -37,8 +50,8 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-harbor-pelican-cyclist"><img src="assets/thumbs/carbon-harbor-pelican-cyclist.jpg" width="200" alt="Harbor Pelican Cyclist"></a><br><a href="cases/carbon-harbor-pelican-cyclist.md">Harbor Pelican Cyclist</a> · 👍 162</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama"><img src="assets/thumbs/carbon-mechanical-kraken-diorama.jpg" width="200" alt="Mechanical Kraken Diorama"></a><br><a href="cases/carbon-mechanical-kraken-diorama.md">Mechanical Kraken Diorama</a> · 👍 162</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship"><img src="assets/thumbs/carbon-red-hulled-sailing-ship.jpg" width="200" alt="Red-Hulled Sailing Ship"></a><br><a href="cases/carbon-red-hulled-sailing-ship.md">Red-Hulled Sailing Ship</a> · 👍 153</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-kraken-diorama"><img src="assets/thumbs/carbon-mechanical-kraken-diorama.jpg" width="200" alt="Mechanical Kraken Diorama"></a><br><a href="cases/carbon-mechanical-kraken-diorama.md">Mechanical Kraken Diorama</a> · 👍 162<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-red-hulled-sailing-ship"><img src="assets/thumbs/carbon-red-hulled-sailing-ship.jpg" width="200" alt="Red-Hulled Sailing Ship"></a><br><a href="cases/carbon-red-hulled-sailing-ship.md">Red-Hulled Sailing Ship</a> · 👍 153<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-frog-skateboard-scene"><img src="assets/thumbs/carbon-frog-skateboard-scene.jpg" width="200" alt="Frog Skateboard Scene"></a><br><a href="cases/carbon-frog-skateboard-scene.md">Frog Skateboard Scene</a> · 👍 145</td>
 </tr>
 <tr>
@@ -62,7 +75,7 @@ The best real-world Gemini 4 Carbon outputs people posted, picked by [EvalCases]
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-sports-car-svg"><img src="assets/thumbs/carbon-sports-car-svg.jpg" width="200" alt="Sports Car SVG"></a><br><a href="cases/carbon-sports-car-svg.md">Sports Car SVG</a> · 👍 50</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/late-mirror-curve-mirror-short-film-gemini-4-carbon"><img src="assets/thumbs/late-mirror-curve-mirror-short-film-gemini-4-carbon.jpg" width="200" alt="The Late Mirror: A 70-Second Short Film About Roadside Curve Mirrors"></a><br><a href="cases/late-mirror-curve-mirror-short-film-gemini-4-carbon.md">The Late Mirror: A 70-Second Short Film About Roadside Curve Mirrors</a> · 👍 27</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-shark"><img src="assets/thumbs/carbon-mechanical-shark.jpg" width="200" alt="Mechanical Shark"></a><br><a href="cases/carbon-mechanical-shark.md">Mechanical Shark</a> · 👍 34</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-shark"><img src="assets/thumbs/carbon-mechanical-shark.jpg" width="200" alt="Mechanical Shark"></a><br><a href="cases/carbon-mechanical-shark.md">Mechanical Shark</a> · 👍 34<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
@@ -73,7 +86,7 @@ Gemini 4 Carbon side by side with other models. Each comparison also appears in 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-bicycle-animation-three-models"><img src="assets/thumbs/carbon-bicycle-animation-three-models.jpg" width="200" alt="Bicycle Animation Across Three Models"></a><br><a href="comparisons/carbon-bicycle-animation-three-models.md">Bicycle Animation Across Three Models</a> · 👍 585</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-radial-engine-comparison"><img src="assets/thumbs/carbon-radial-engine-comparison.jpg" width="200" alt="Nine-Cylinder Radial Engine"></a><br><a href="comparisons/carbon-radial-engine-comparison.md">Nine-Cylinder Radial Engine</a> · 👍 337</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-radial-engine-comparison"><img src="assets/thumbs/carbon-radial-engine-comparison.jpg" width="200" alt="Nine-Cylinder Radial Engine"></a><br><a href="comparisons/carbon-radial-engine-comparison.md">Nine-Cylinder Radial Engine</a> · 👍 337<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jony-palino-detail-compare-gpt-6-3-astra"><img src="assets/thumbs/jony-palino-detail-compare-gpt-6-3-astra.jpg" width="200" alt="Detail Level Across Four Models"></a><br><a href="comparisons/jony-palino-detail-compare-gpt-6-3-astra.md">Detail Level Across Four Models</a> · 👍 153</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-zombie-hand-animation"><img src="assets/thumbs/carbon-zombie-hand-animation.jpg" width="200" alt="Zombie Hand Animation"></a><br><a href="comparisons/carbon-zombie-hand-animation.md">Zombie Hand Animation</a> · 👍 175</td>
 </tr>
@@ -85,7 +98,7 @@ Gemini 4 Carbon side by side with other models. Each comparison also appears in 
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-cafe-racer-inspection"><img src="assets/thumbs/carbon-cafe-racer-inspection.jpg" width="200" alt="Café Racer Inspection"></a><br><a href="comparisons/carbon-cafe-racer-inspection.md">Café Racer Inspection</a> · 👍 130</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-haunted-house-website"><img src="assets/thumbs/carbon-haunted-house-website.jpg" width="200" alt="Haunted House Website"></a><br><a href="comparisons/carbon-haunted-house-website.md">Haunted House Website</a> · 👍 114</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-haunted-house-website"><img src="assets/thumbs/carbon-haunted-house-website.jpg" width="200" alt="Haunted House Website"></a><br><a href="comparisons/carbon-haunted-house-website.md">Haunted House Website</a> · 👍 114<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/buzzsaw-room-escape-four-model-stack"><img src="assets/thumbs/buzzsaw-room-escape-four-model-stack.jpg" width="200" alt="Buzzsaw room escape, four-model stack"></a><br><a href="comparisons/buzzsaw-room-escape-four-model-stack.md">Buzzsaw room escape, four-model stack</a> · 👍 37</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/octopus-reef-ledge-comparison"><img src="assets/thumbs/octopus-reef-ledge-comparison.jpg" width="200" alt="Octopus Gripping a Reef Ledge"></a><br><a href="comparisons/octopus-reef-ledge-comparison.md">Octopus Gripping a Reef Ledge</a> · 👍 95</td>
 </tr>
@@ -99,12 +112,12 @@ Gemini 4 Carbon side by side with other models. Each comparison also appears in 
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/freestyle-swimmer-four-model-stack"><img src="assets/thumbs/freestyle-swimmer-four-model-stack.jpg" width="200" alt="Freestyle swimmer pool sim, four-model stack"></a><br><a href="comparisons/freestyle-swimmer-four-model-stack.md">Freestyle swimmer pool sim, four-model stack</a> · 👍 53</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-v8-engine-inspection"><img src="assets/thumbs/carbon-v8-engine-inspection.jpg" width="200" alt="V8 Engine Inspection"></a><br><a href="comparisons/carbon-v8-engine-inspection.md">V8 Engine Inspection</a> · 👍 70</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison"><img src="assets/thumbs/lion-juggling-seasons-svg-comparison.jpg" width="200" alt="Juggling Lion Across Four Seasons"></a><br><a href="comparisons/lion-juggling-seasons-svg-comparison.md">Juggling Lion Across Four Seasons</a> · 👍 60</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison"><img src="assets/thumbs/lion-juggling-seasons-svg-comparison.jpg" width="200" alt="Juggling Lion Across Four Seasons"></a><br><a href="comparisons/lion-juggling-seasons-svg-comparison.md">Juggling Lion Across Four Seasons</a> · 👍 60<br><small>Full prompt included</small></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-trio-prompt-comparison"><img src="assets/thumbs/gemini-4-trio-prompt-comparison.jpg" width="200" alt="Gemini 4 Trio Prompt Comparison"></a><br><a href="comparisons/gemini-4-trio-prompt-comparison.md">Gemini 4 Trio Prompt Comparison</a> · 👍 59</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-eagle"><img src="assets/thumbs/carbon-mechanical-eagle.jpg" width="200" alt="Mechanical Eagle"></a><br><a href="comparisons/carbon-mechanical-eagle.md">Mechanical Eagle</a> · 👍 58</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-eagle"><img src="assets/thumbs/carbon-mechanical-eagle.jpg" width="200" alt="Mechanical Eagle"></a><br><a href="comparisons/carbon-mechanical-eagle.md">Mechanical Eagle</a> · 👍 58<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-watch-inspection"><img src="assets/thumbs/carbon-mechanical-watch-inspection.jpg" width="200" alt="Mechanical Watch Inspection"></a><br><a href="comparisons/carbon-mechanical-watch-inspection.md">Mechanical Watch Inspection</a> · 👍 56</td>
 </tr>
 <tr>
