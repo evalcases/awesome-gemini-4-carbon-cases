@@ -9,7 +9,7 @@ A Conway's Game of Life simulation on a grid: cells form a stick figure, then bu
 | Model | [Gemini 4 Carbon](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@UFO2002616](https://x.com/UFO2002616) |
-| Original post | 8.7k views · 80 likes · 2 reposts · 12 bookmarks · 9 replies (as of 2026-12-24) |
+| Original post | 8.7k views · 80 likes · 2 reposts · 12 bookmarks · 9 replies (as of 2026-12-25) |
 
 ## Output
 
