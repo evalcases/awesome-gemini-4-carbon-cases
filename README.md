@@ -79,7 +79,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (30)
+## Comparisons (31)
 
 Gemini 4 Carbon side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -115,18 +115,19 @@ Gemini 4 Carbon side by side with other models. Each comparison also appears in 
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chrome-dino-speedrun-comparison"><img src="assets/thumbs/chrome-dino-speedrun-comparison.jpg" width="200" alt="Chrome Dino Game Build Race"></a><br><a href="comparisons/chrome-dino-speedrun-comparison.md">Chrome Dino Game Build Race</a> · 👍 64</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-models-animated-running-ostrich"><img src="assets/thumbs/four-models-animated-running-ostrich.jpg" width="200" alt="Animated Ostrich Runs Across a Savanna"></a><br><a href="comparisons/four-models-animated-running-ostrich.md">Animated Ostrich Runs Across a Savanna</a> · 👍 38</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lion-juggling-seasons-svg-comparison"><img src="assets/thumbs/lion-juggling-seasons-svg-comparison.jpg" width="200" alt="Juggling Lion Across Four Seasons"></a><br><a href="comparisons/lion-juggling-seasons-svg-comparison.md">Juggling Lion Across Four Seasons</a> · 👍 60<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-trio-prompt-comparison"><img src="assets/thumbs/gemini-4-trio-prompt-comparison.jpg" width="200" alt="Gemini 4 Trio Prompt Comparison"></a><br><a href="comparisons/gemini-4-trio-prompt-comparison.md">Gemini 4 Trio Prompt Comparison</a> · 👍 59</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-eagle"><img src="assets/thumbs/carbon-mechanical-eagle.jpg" width="200" alt="Mechanical Eagle"></a><br><a href="comparisons/carbon-mechanical-eagle.md">Mechanical Eagle</a> · 👍 58<br><small>Full prompt included</small></td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58<br><small>Full prompt included</small></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-two-stroke-engine"><img src="assets/thumbs/carbon-two-stroke-engine.jpg" width="200" alt="Two-Stroke Engine"></a><br><a href="comparisons/carbon-two-stroke-engine.md">Two-Stroke Engine</a> · 👍 58<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-mechanical-watch-inspection"><img src="assets/thumbs/carbon-mechanical-watch-inspection.jpg" width="200" alt="Mechanical Watch Inspection"></a><br><a href="comparisons/carbon-mechanical-watch-inspection.md">Mechanical Watch Inspection</a> · 👍 56</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astra-website-redesign"><img src="assets/thumbs/astra-website-redesign.jpg" width="200" alt="Website Redesign"></a><br><a href="comparisons/astra-website-redesign.md">Website Redesign</a> · 👍 54</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/buzzsaw-escape-rooms-four-ai-models-comparison"><img src="assets/thumbs/buzzsaw-escape-rooms-four-ai-models-comparison.jpg" width="200" alt="Four AI Models Escaping Rooms with Buzzsaws"></a><br><a href="comparisons/buzzsaw-escape-rooms-four-ai-models-comparison.md">Four AI Models Escaping Rooms with Buzzsaws</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-pelican-bicycle-carbon-vs-sol"><img src="assets/thumbs/threejs-pelican-bicycle-carbon-vs-sol.jpg" width="200" alt="Three.js Pelican on a Bicycle: Carbon vs Sol"></a><br><a href="comparisons/threejs-pelican-bicycle-carbon-vs-sol.md">Three.js Pelican on a Bicycle: Carbon vs Sol</a> · 👍 48</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-pelican-bicycle-carbon-vs-sol"><img src="assets/thumbs/threejs-pelican-bicycle-carbon-vs-sol.jpg" width="200" alt="Three.js Pelican on a Bicycle: Carbon vs Sol"></a><br><a href="comparisons/threejs-pelican-bicycle-carbon-vs-sol.md">Three.js Pelican on a Bicycle: Carbon vs Sol</a> · 👍 48</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-rooms-buzzsaw-escape-comparison"><img src="assets/thumbs/four-rooms-buzzsaw-escape-comparison.jpg" width="200" alt="Four Rooms, Buzzsaws Closing In: Astra 6.3, Gemini 4 Carbon, Fable 5.2 and Grok 4.7"></a><br><a href="comparisons/four-rooms-buzzsaw-escape-comparison.md">Four Rooms, Buzzsaws Closing In: Astra 6.3, Gemini 4 Carbon, Fable 5.2 and Grok 4.7</a> · 👍 18</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/looping-walk-cycle-four-models"><img src="assets/thumbs/looping-walk-cycle-four-models.jpg" width="200" alt="Looping Walk Cycle: Four Models"></a><br><a href="comparisons/looping-walk-cycle-four-models.md">Looping Walk Cycle: Four Models</a> · 👍 29</td>
 </tr>
